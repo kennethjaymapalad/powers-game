@@ -1,0 +1,6 @@
+{
+  "name": "Neuralis",
+  "description": "Infinite cyberpunk idle RPG where you unlock procedural superpowers every day and farm sectors while offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
